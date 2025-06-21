@@ -1,0 +1,26 @@
+- A1: 
+     - [ ] Sensible Use Case
+     - [ ] The deployment contains an example of a Docker secret.
+     - [ ] Fix problems with new Lib version and updated releases.yml
+- A2:
+    -  [ ] Excellent: Vagrant generates a valid inventory.cfg for Ansible that contains all (and only) the active nodes. Now it uses extra_vars essentially the same thing but I think we need to do it in a .cfg
+    -  [ ] Overall code could be improved in code quality (work in progress)
+- A3: 
+    -  [ ] Excellent - All VMs mount the same shared VirtualBox folder as /mnt/shared into the VM. The `Vagrantfile` has `config.vm.synced_folder ".", "/vagrant", disabled: true
+    -  [ ] Good: The dashboard employs variable timeframe selectors to parameterize the queries. Currently just  default timeframe (-1h) so not variable. 
+- A4:
+    -  [ ]  ML test score methodology optimization according to lecture
+    -  [ ] Continous training
+    -  [ ] dvc I am not sure
+- A5:
+    -  [ ] The versions of model-service and app are consistent and sticky sessions (work in in pull request 19 operation)
+    -  [ ] Excellent The documentation explains the decision process for accepting or rejecting the experiment in details,
+ie.g., which criteria is used and how the available dashboard supports the decision
+    -  [ ] Continous-experimentation.md
+    -  [ ] extension.md
+
+Overall: 
+  -  [ ] Add more documentation
+  -  [ ] Implement experiment and sensible use case adjust frontend
+  -  [ ] Clean up a bit
+  -  [ ] Prepare presentation/demo # 
