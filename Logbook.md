@@ -11,7 +11,7 @@
 - A4:
     -  [ ] ML test score methodology optimization according to lecture (Marvin)
     -  [ ] Continous training
-    -  [ ] dvc I am not sure
+    -  [ ] dvc I am not sure what is still left
 - A5:
     -  [ ] The versions of model-service and app are consistent and sticky sessions (work in in pull request 19 operation) (Marvin)
     -  [ ] Excellent The documentation explains the decision process for accepting or rejecting the experiment in details,
