@@ -8,6 +8,8 @@
 - A3: 
     -  [ ] Excellent - All VMs mount the same shared VirtualBox folder as /mnt/shared into the VM. The `Vagrantfile` has `config.vm.synced_folder ".", "/vagrant", disabled: true
     -  [ ] Good: The dashboard employs variable timeframe selectors to parameterize the queries. Currently just  default timeframe (-1h) so not variable. 
+    -  [ ] Counter Metric
+    -  [ ] Pre Deployed secrets and use through env variables for email auth
 - A4:
     -  [ ] ML test score methodology optimization according to lecture (Marvin)
     -  [ ] Continous training
