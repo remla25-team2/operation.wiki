@@ -17,7 +17,7 @@
     -  [ ] Excellent The documentation explains the decision process for accepting or rejecting the experiment in details,
 ie.g., which criteria is used and how the available dashboard supports the decision
     -  [ ] Continous-experimentation.md (Marvin ..
-    -  [ ] extension.md
+    -  [ ] extension.md (Akshay)
 
 Overall: 
   -  [ ] Add more documentation
