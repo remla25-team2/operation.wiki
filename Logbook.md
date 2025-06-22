@@ -18,7 +18,7 @@
     -  [ ] The versions of model-service and app are consistent and sticky sessions (work in in pull request 19 operation) (Marvin)
     -  [ ] Excellent The documentation explains the decision process for accepting or rejecting the experiment in details,
 ie.g., which criteria is used and how the available dashboard supports the decision
-    -  [ ] Continous-experimentation.md (Marvin ..
+    -  [ ] Continous-experimentation.md (Marvin .. <- Ill be writing a bit here, in regards to the metrics - Angelos
     -  [ ] extension.md (Akshay)
 
 Overall: 
