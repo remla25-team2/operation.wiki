@@ -4,11 +4,11 @@
      - [X] Fix problems with new Lib version and updated releases.yml
 - A2:
     - [ ] Sufficient: "The VMs are provisioned with Ansible and the provisioning finishes within a maximum of 5 minutes." I am getting stuck here (marvin)
-    -  [X] Excellent: Vagrant generates a valid inventory.cfg for Ansible that contains all (and only) the active nodes. Now it uses extra_vars essentially the same thing but I think we need to do it in a .cfg  (Marvin) PR(21)
+    -  [X] Excellent: Vagrant generates a valid inventory.cfg for Ansible that contains all (and only) the active nodes. Now it uses extra_vars essentially the same thing but I think we need to do it in a .cfg  (Marvin) PR(23)
     -  [ ] Overall code could be improved in code quality (work in progress) (Marvin) 
     - [ ] "The in-class exercises of the Kubernetes and Istio lectures can be deployed and are functional."
 - A3: 
-    -  [ ] Excellent - All VMs mount the same shared VirtualBox folder as /mnt/shared into the VM. The `Vagrantfile` has `config.vm.synced_folder ".", "/vagrant", disabled: true
+    -  [ ] Excellent - All VMs mount the same shared VirtualBox folder as /mnt/shared into the VM. The `Vagrantfile` has `config.vm.synced_folder ".", "/vagrant", disabled: true PR(24)
     -  [X] Good: The dashboard employs variable timeframe selectors to parameterize the queries. Currently just  default timeframe (-1h) so not variable. 
     -  [ ] Counter Metric
     -  [ ] Pre Deployed secrets and use through env variables for email auth
