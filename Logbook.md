@@ -1,7 +1,7 @@
 - A1: 
      - [ ] Sensible Use Case
      - [ ] The deployment contains an example of a Docker secret.
-     - [ ] Fix problems with new Lib version and updated releases.yml
+     - [X] Fix problems with new Lib version and updated releases.yml
 - A2:
     -  [ ] Excellent: Vagrant generates a valid inventory.cfg for Ansible that contains all (and only) the active nodes. Now it uses extra_vars essentially the same thing but I think we need to do it in a .cfg  (Marvin)
     -  [ ] Overall code could be improved in code quality (work in progress) (Marvin) 
