@@ -1,5 +1,5 @@
 - A1: 
-     - [ ] Sensible Use Case
+     - [X] Sensible Use Case
      - [ ] The deployment contains an example of a Docker secret.
      - [X] Fix problems with new Lib version and updated releases.yml
 - A2:
@@ -7,14 +7,14 @@
 - A3: 
     -  [ ] Excellent - All VMs mount the same shared VirtualBox folder as /mnt/shared into the VM. The `Vagrantfile` has `config.vm.synced_folder ".", "/vagrant", disabled: true PR(24)
     -  [X] Good: The dashboard employs variable timeframe selectors to parameterize the queries. Currently just  default timeframe (-1h) so not variable. 
-    -  [ ] Counter Metric
-    -  [ ] Pre Deployed secrets and use through env variables for email auth
+    -  [X] Counter Metric (We have on experiment dashboard ill add one 
+    -  [X] Pre Deployed secrets and use through env variables for email auth
 - A4:
     -  [ ] ML test score methodology optimization according to lecture (Marvin)
     -  [ ] Continous training
     -  [ ] dvc I am not sure what is still left
 - A5:
-    -  [ ] The versions of model-service and app are consistent and sticky sessions (work in in pull request 19 operation) (Marvin)
+    -  [X] The versions of model-service and app are consistent and sticky sessions (work in in pull request 19 operation) (Marvin)
     -  [ ] Excellent The documentation explains the decision process for accepting or rejecting the experiment in details,
 ie.g., which criteria is used and how the available dashboard supports the decision
     -  [ ] Continous-experimentation.md (Marvin .. <- Ill be writing a bit here, in regards to the metrics - Angelos
