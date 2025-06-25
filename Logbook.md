@@ -1,6 +1,6 @@
 - A1: 
      - [X] Sensible Use Case
-     - [ ] The deployment contains an example of a Docker secret.
+     - [ ] The deployment contains an example of a Docker secret. still commented out here because I thought it would be annoying for testing; https://github.com/remla25-team2/operation/pull/18/files
      - [X] Fix problems with new Lib version and updated releases.yml
 - A2:
     -  [X] Excellent: Vagrant generates a valid inventory.cfg for Ansible that contains all (and only) the active nodes. Now it uses extra_vars essentially the same thing but I think we need to do it in a .cfg  (Marvin) PR(23)
