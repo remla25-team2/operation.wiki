@@ -10,7 +10,7 @@
     -  [X] Counter Metric (We have on experiment dashboard ill add one 
     -  [X] Pre Deployed secrets and use through env variables for email auth
 - A4:
-    -  [ ] ML test score methodology optimization according to lecture (Marvin)
+    -  [X] ML test score methodology optimization according to lecture (Marvin)
     -  [ ] Continous training
     -  [ ] dvc I am not sure what is still left
 - A5:
